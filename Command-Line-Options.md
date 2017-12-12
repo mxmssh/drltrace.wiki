@@ -44,7 +44,7 @@ Maximum number of arguments to print.  This option allows to limit the number of
 
 ```default value: true```
 
-Use config file that comes with drltrace and located in the same path. Specify ```no_use_config``` and provide a path to custom config file using ```-config``` option.
+Use config file that comes with drltrace and located in the same path. Specify ```-no_use_config``` and provide a path to custom config file using ```-config``` option.
 
 ----------
 ```-config```
