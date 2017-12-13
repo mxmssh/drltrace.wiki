@@ -1,6 +1,6 @@
 ### Introduction
 
-Drltrace was originally created and distributed as an additional module for [DrMemory](https://github.com/DynamoRIO/drmemory). Currently, we use truncated version of DrMemory's CMake file to build drltrace. However, you can also build & use old (but working) version of drltrace as a part of DrMemory using the following [guide](https://github.com/DynamoRIO/drmemory/wiki/How-To-Build).
+Drltrace was originally created and distributed as an additional module for [DrMemory](https://github.com/DynamoRIO/drmemory). Currently, we use truncated version of DrMemory's CMake file to build drltrace. However, you can also build & use old (but still working) version of drltrace as a part of DrMemory using the following [guide](https://github.com/DynamoRIO/drmemory/wiki/How-To-Build).
 
 ### Windows Build Requirements
 
