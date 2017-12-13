@@ -53,7 +53,14 @@ cd build
 ```
 Step 2. Building
 
+Debug Version
 ```
 cmake -DCMAKE_BUILD_TYPE=Debug ../drltrace/drltrace_src/
+make
+```
+
+Release Version
+```
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ../drltrace/drltrace_src/
 make
 ```
