@@ -5,7 +5,7 @@ Drltrace was originally created and distributed as an additional module for [DrM
 ### Windows Build Requirements
 
 To build drltrace you will need:
-1. Microsoft Visual Studio 2013 (the older shouldn't work and we didn't tested yet newer versions). 
+1. Microsoft Visual Studio 2013 (the older versions shouldn't work and we didn't tested yet newer versions). 
 2. Drltrace (as DrMemory) needs redistributable copies of dbghelp.dll and symsrv.dll. These are available in a Visual Studio or SDK installation that has the Remote Debugger installed, in the Windows 8 SDK, and in the WDK or DDK.
 3. CMake for Windows (not for Cygwin!) at least 2.8.10.1.
 
