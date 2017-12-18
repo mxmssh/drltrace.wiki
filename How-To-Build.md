@@ -32,7 +32,7 @@ cmake --build .
 
 Release Version
 ```
-cmake -G"Visual Studio 12" -DCMAKE_BUILD_TYPE=Debug ..\drltrace\drltrace_src\
+cmake -G"Visual Studio 12" -DCMAKE_BUILD_TYPE=RelWithDebInfo ..\drltrace\drltrace_src\
 cmake --build .
 ```
 
