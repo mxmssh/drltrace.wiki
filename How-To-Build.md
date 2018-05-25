@@ -31,11 +31,6 @@ Debug Version (32-bit)
 cmake -G"Visual Studio 12" -DCMAKE_BUILD_TYPE=Debug ..\drltrace\drltrace_src\
 cmake --build .
 ```
-Debug Version (64-bit)
-```
-cmake -G"Visual Studio 12 Win64" -DCMAKE_BUILD_TYPE=Debug ..\drltrace\drltrace_src\
-cmake --build .
-```
 
 Release Version (32-bit)
 ```
@@ -43,11 +38,7 @@ cmake -G"Visual Studio 12" -DCMAKE_BUILD_TYPE=RelWithDebInfo ..\drltrace\drltrac
 cmake --build . --config RelWithDebInfo
 ```
 
-Release Version (64-bit)
-```
-cmake -G"Visual Studio 12 Win64" -DCMAKE_BUILD_TYPE=RelWithDebInfo ..\drltrace\drltrace_src\
-cmake --build . --config RelWithDebInfo
-```
+If you need a 64-bit build, choose ```VS2013 x64 Cross Tools Command Prompt``` and pass ```-G"Visual Studio 12 Win64"``` to cmake
 
 ### Linux Build Requirements
 
