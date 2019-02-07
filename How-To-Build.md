@@ -20,7 +20,7 @@ From the command line, set up the path and environment variables for Visual Stud
 ### Step 2. Downloading sources
 
 ```
-git clone https://github.com/mxmssh/drltrace.git
+git clone --recursive https://github.com/mxmssh/drltrace.git
 mkdir build
 cd build
 ```
