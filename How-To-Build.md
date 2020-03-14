@@ -68,3 +68,12 @@ Release Version
 cmake ../drltrace/drltrace_src/
 make
 ```
+
+32-bit version (assuming you are on x64 machine)
+```
+export CFLAGS=-m32
+export CXXFLAGS=-m32
+export LDFLAGS=-m32
+cmake ../drltrace/drltrace_src/
+make
+```
