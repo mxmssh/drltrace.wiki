@@ -71,9 +71,7 @@ make
 
 32-bit version (assuming you are on x64 machine)
 ```
-export CFLAGS=-m32
-export CXXFLAGS=-m32
-export LDFLAGS=-m32
-cmake ../drltrace/drltrace_src/
+sudo apt-get install g++-multilib
+CFLAGS=-m32 CXXFLAGS=-m32 cmake ../drltrace/drltrace_src/
 make
 ```
